@@ -9,8 +9,21 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        primary: {
+          DEFAULT: "#0ea5e9",
+          dark: "#0284c7",
+        },
+        emergency: "#f97316",
+        accent: "#1e40af",
+        slate: {
+          dark: "#0f172a",
+        },
+      },
+      fontFamily: {
+        heebo: ["var(--font-heebo)", "sans-serif"],
+      },
+      animation: {
+        pulse: "pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite",
       },
     },
   },
